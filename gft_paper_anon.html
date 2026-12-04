@@ -15,8 +15,14 @@
 </head>
 <body>
   <h1>Adaptive Anchor Sampling and Canonical-Path Certificate</h1>
-  <p>Autore: Aishwarya Ram</p>
-  <p>Anno: 2026</p>
+  <p>Author: Aishwarya Ram</p>
+  <p>Year: 2026</p>
+
+  <h2>Abstract</h2>
+  <p>
+The fuzzy transform (F-transform) summarises a signal by local weighted averages over a fuzzy partition of its domain. We study it for signals on graphs, where the partition is defined by graph distances to a small set of anchor nodes. We make three contributions. First, we prove a certificate: for any anchor set and any signal, the squared reconstruction error of the F-transform is at most κ times the Dirichlet energy f ⊤Lf, where κ depends only on the fuzzy partition and is computed with canonical shortest paths, as in Poincaré inequalities for Markov chains. Hence the error curve of the F-transform, as a function of the number of anchors, is controlled by the graph frequency (Rayleigh quotient) of the signal, without any eigendecomposition. Second, we propose a residual-weighted farthest-point rule that adds anchors adaptively where the reconstruction residual is large. Third, we use the error curve and the spatial spread of the adaptive anchors as a descriptor to characterise the signal. In experiments on three graphs of 400 nodes and four families of signals, the certificate holds in all 180 evaluations but is conservative (the measured squared error is about 2% of the bound on average and at most 7% in any evaluation); the adaptive anchors improve on random anchors but are not significantly better than farthest-point anchors; and spectral approximations are more accurate than the F-transform at equal number of coefficients. As a descriptor, the F-transform features classify the four signal families with accuracy comparable to Laplacian band energies on grid and geometric graphs (0.98 and 0.87 against 0.94 and 0.85 at low noise) but lower on a community graph, and they are not better than the single Rayleigh quotient. The study is synthetic and its conclusions are accordingly limited.
+  </p>
+  
 
   <p>
     <a href="gft_paper_anon.pdf">Full-text PDF</a>
