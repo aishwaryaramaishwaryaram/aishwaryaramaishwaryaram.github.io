@@ -1,25 +1,50 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="utf-8">
-  <title>Adaptive Anchor Sampling and Canonical-Path Certificate</title>
-
-  <meta name="citation_title"
-        content="Adaptive Anchor Sampling and Canonical-Path Certificate">
-  <meta name="citation_author"
-        content="Ram, Aishwarya">
-  <meta name="citation_publication_date"
-        content="2026/12/04">
-  <meta name="citation_pdf_url"
-        content="https://aishwaryaramaishwaryaram.github.io/pdf/gft_paper_anon.pdf">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I miei paper</title>
 </head>
 <body>
-  <h1>Adaptive Anchor Sampling and Canonical-Path Certificate</h1>
-  <p>Autore: Aishwarya Ram</p>
-  <p>Anno: 2026</p>
+  <h1>I miei paper</h1>
 
-  <p>
-    <a href="pdf/gft_paper_anon.pdf">Download PDF</a>
-  </p>
+  <ul>
+    <li><a href="paper-1.html">Paper 1</a></li>
+    <li><a href="paper-2.html">Paper 2</a></li>
+    <li><a href="paper-3.html">Paper 3</a></li>
+    <li><a href="paper-4.html">Paper 4</a></li>
+  </ul>
+</body>
+</html>
+Non collegare direttamente i visitatori a paper-1.pdf se vuoi che il PDF venga mostrato dentro una pagina personalizzata.
+paper-1.html
+La pagina del primo paper può contenere il PDF incorporato così:
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper 1</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+
+    .pdf-viewer {
+      width: 100%;
+      height: 100vh;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    class="pdf-viewer"
+    src="pdf/gft_paper_anon.pdf"
+    title="Adaptive Anchor Sampling and Canonical-Path Certificate">
+  </iframe>
 </body>
 </html>
