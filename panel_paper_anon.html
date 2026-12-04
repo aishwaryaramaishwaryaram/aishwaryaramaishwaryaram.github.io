@@ -11,15 +11,20 @@
   <meta name="citation_publication_date"
         content="2026/12/04">
   <meta name="citation_pdf_url"
-        content="https://aishwaryaramaishwaryaram.github.io/pdf/panel_paper_anon.pdf">
+        content="https://aishwaryaramaishwaryaram.github.io/panel_paper_anon.pdf">
 </head>
 <body>
   <h1>Approximating a Panel of LLMs by Adaptive Kernel Sampling</h1>
-  <p>Autore: Aishwarya Ram</p>
-  <p>Anno: 2026</p>
+  <p>Author: Aishwarya Ram</p>
+  <p>Year: 2026</p>
+
+    <h2>Abstract</h2>
+  <p>
+Panels of language models that vote on an input are increasingly used as judges, verifiers and routers, but querying them is expensive and their behaviour depends sharply on the prompt. We ask what happens when such a panel is replaced by a cheap surrogate built from a limited number of adaptively chosen queries. We model each LLM as a response surface over a prompt-embedding space, approximate it with a kernel (Gaussian-process) regressor, and study the decision fidelity of the resulting surrogate panel, that is, how often its majority vote coincides with that of the true panel. We show analytically that surrogate errors are tolerated where the LLMs agree and amplified where their votes are split, and we propose a pivotal-vote acquisition rule that targets the queries most likely to change the panel’s decision. In a simulation with synthetic LLMs, 60 environments per dimension and budgets of 12–40 queries per LLM, decision-focused sampling raises fidelity over uniform sampling by about 2–3 percentage points (for instance 93.8% against 91.3% at 24 queries per LLM), concentrates the remaining errors in the contested region (73–88% fidelity there against 94–99% where the LLMs agree), and worsens the global accuracy of the individual surrogates. The pivotal-vote rule is not better than a simple per-LLM boundary-sampling baseline, and letting it allocate queries freely among the LLMs does not help and can starve one of them. The study is simulated, and we discuss what remains to be shown with real models.
+  </p>
 
   <p>
-    <a href="pdf/panel_paper_anon.pdf">Download PDF</a>
+    <a href="panel_paper_anon.pdf">Full-text PDF</a>
   </p>
 </body>
 </html>
